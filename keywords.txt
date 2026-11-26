@@ -1,0 +1,144 @@
+#######################################
+# Syntax Coloring Map For TCS3448
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+TCS3448	KEYWORD1
+Gain	KEYWORD1
+FlickerGain	KEYWORD1
+FlickerStatus	KEYWORD1
+ChannelMode	KEYWORD1
+Channel	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+reset	KEYWORD2
+isConnected	KEYWORD2
+getPartId	KEYWORD2
+getRevisionId	KEYWORD2
+getAuxId	KEYWORD2
+readRegister	KEYWORD2
+writeRegister	KEYWORD2
+setPowerOn	KEYWORD2
+setAlsEnabled	KEYWORD2
+setWaitEnabled	KEYWORD2
+startMeasurement	KEYWORD2
+stopMeasurement	KEYWORD2
+isMeasurementReady	KEYWORD2
+setIntegrationTime	KEYWORD2
+getIntegrationTimeMicros	KEYWORD2
+setAtime	KEYWORD2
+getAtime	KEYWORD2
+setAstep	KEYWORD2
+getAstep	KEYWORD2
+getFullScale	KEYWORD2
+setWaitTime	KEYWORD2
+getWaitTime	KEYWORD2
+setWaitLong	KEYWORD2
+setGain	KEYWORD2
+getGain	KEYWORD2
+setChannelMode	KEYWORD2
+getChannelMode	KEYWORD2
+readChannels	KEYWORD2
+isDataSaturated	KEYWORD2
+getDataGain	KEYWORD2
+getStatus	KEYWORD2
+getStatus2	KEYWORD2
+getStatus3	KEYWORD2
+getStatus4	KEYWORD2
+getStatus5	KEYWORD2
+clearInterrupts	KEYWORD2
+setInterruptThresholds	KEYWORD2
+setInterruptLowThreshold	KEYWORD2
+setInterruptHighThreshold	KEYWORD2
+setInterruptPersistence	KEYWORD2
+setInterruptChannel	KEYWORD2
+setAlsInterruptEnabled	KEYWORD2
+setFifoInterruptEnabled	KEYWORD2
+setSaturationInterruptEnabled	KEYWORD2
+setSystemInterruptEnabled	KEYWORD2
+setSleepAfterInterrupt	KEYWORD2
+clearSleepAfterInterrupt	KEYWORD2
+setFlickerEnabled	KEYWORD2
+setFlickerGain	KEYWORD2
+setFlickerIntegrationTime	KEYWORD2
+getFlickerIntegrationTime	KEYWORD2
+getFlickerStatus	KEYWORD2
+isFlickerDetected	KEYWORD2
+clearFlickerStatus	KEYWORD2
+setFifoWriteMask	KEYWORD2
+setFifoThreshold	KEYWORD2
+getFifoLevel	KEYWORD2
+readFifo	KEYWORD2
+clearFifo	KEYWORD2
+setLedEnabled	KEYWORD2
+setLedDriveCurrent	KEYWORD2
+setLedCurrent	KEYWORD2
+setGpioInverted	KEYWORD2
+setGpioInputEnabled	KEYWORD2
+setGpioOutput	KEYWORD2
+readGpio	KEYWORD2
+setLowPowerIdle	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+TCS3448_ADDRESS	LITERAL1
+TCS3448_PART_ID	LITERAL1
+TCS3448_ADC_COUNT	LITERAL1
+GAIN_0_5X	LITERAL1
+GAIN_1X	LITERAL1
+GAIN_2X	LITERAL1
+GAIN_4X	LITERAL1
+GAIN_8X	LITERAL1
+GAIN_16X	LITERAL1
+GAIN_32X	LITERAL1
+GAIN_64X	LITERAL1
+GAIN_128X	LITERAL1
+GAIN_256X	LITERAL1
+GAIN_512X	LITERAL1
+GAIN_1024X	LITERAL1
+GAIN_2048X	LITERAL1
+FD_GAIN_0_5X	LITERAL1
+FD_GAIN_1X	LITERAL1
+FD_GAIN_2X	LITERAL1
+FD_GAIN_4X	LITERAL1
+FD_GAIN_8X	LITERAL1
+FD_GAIN_16X	LITERAL1
+FD_GAIN_32X	LITERAL1
+FD_GAIN_64X	LITERAL1
+FD_GAIN_128X	LITERAL1
+FD_GAIN_256X	LITERAL1
+FD_GAIN_512X	LITERAL1
+FD_GAIN_1024X	LITERAL1
+FD_GAIN_2048X	LITERAL1
+FD_VALID	LITERAL1
+FD_SATURATED	LITERAL1
+FD_120HZ_VALID	LITERAL1
+FD_100HZ_VALID	LITERAL1
+FD_120HZ	LITERAL1
+FD_100HZ	LITERAL1
+MODE_6_CHANNELS	LITERAL1
+MODE_12_CHANNELS	LITERAL1
+MODE_18_CHANNELS	LITERAL1
+CHANNEL_F1	LITERAL1
+CHANNEL_F2	LITERAL1
+CHANNEL_F3	LITERAL1
+CHANNEL_F4	LITERAL1
+CHANNEL_F5	LITERAL1
+CHANNEL_F6	LITERAL1
+CHANNEL_F7	LITERAL1
+CHANNEL_F8	LITERAL1
+CHANNEL_FZ	LITERAL1
+CHANNEL_FY	LITERAL1
+CHANNEL_FXL	LITERAL1
+CHANNEL_NIR	LITERAL1
+CHANNEL_VIS	LITERAL1
+CHANNEL_FD	LITERAL1
